@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#dcebff" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#bg)" />
+  <rect
+    x="1"
+    y="1"
+    width="62"
+    height="62"
+    rx="13"
+    fill="none"
+    stroke="#d6e3f7"
+    stroke-width="2"
+  />
+  <path
+    d="M14 54.5H50"
+    stroke="#f5a623"
+    stroke-width="3"
+    stroke-linecap="round"
+  />
+  <g transform="translate(32 32) scale(0.142) translate(-680 -168)">
+    <path
+      fill="#6fb0ff"
+      d="M504 116C600 125 660 170 680 260C560 250 510 190 504 116Z"
+    />
+    <path
+      fill="#6fb0ff"
+      d="M856 116C760 125 700 170 680 260C800 250 850 190 856 116Z"
+    />
+    <path
+      fill="#1e6fe3"
+      d="M556 120C640 150 680 200 680 260C600 245 550 190 556 120Z"
+    />
+    <path
+      fill="#1e6fe3"
+      d="M804 120C720 150 680 200 680 260C760 245 810 190 804 120Z"
+    />
+    <path
+      fill="#f5a623"
+      d="M680 76C700 120 705 150 696 170C692 200 684 230 680 260C676 230 668 200 664 170C655 150 660 120 680 76Z"
+    />
+  </g>
+</svg>
